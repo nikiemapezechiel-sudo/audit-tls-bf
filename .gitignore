@@ -1,0 +1,7 @@
+data/
+*.pem
+*.json
+*.csv
+*.log
+bf_ip_ranges.txt
+__pycache__/
